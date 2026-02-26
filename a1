@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Javascript data types</h1>
+    <script>
+        var a = 69;
+        var b = 67;
+        var c = 67;
+        var d = null;
+        var e = undefined; //undefined variable
+
+        document.write("a and b are equal: "+ (a==b) + "<br>");
+        document.write("b and c are equal: "+ (b==c) + "<br>");
+        document.write("The value of d : " + d + "<br>");
+        document.write("The value of e : " + e + "<br>");
+    </script>
+</body>
+</html>
